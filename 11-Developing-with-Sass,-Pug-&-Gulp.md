@@ -3,7 +3,7 @@ To start developing with this theme you're going to need to install Node.js - ju
 
 ***
 
-The theme was programmed using two wonderful technologies - [Sass](http://sass-lang.com/) for the styles and [Jade](http://jade-lang.com/) to generate HTML files. As well as [Gulp](http://gulpjs.com/) to help manage those technologies. Gulp is also used to help optimise your resources for the production purpose.
+The theme was programmed using two wonderful technologies - [Sass](http://sass-lang.com/) for the styles and [Pug](https://pugjs.org/api/getting-started.html) (FKA Jade) to generate HTML files. As well as [Gulp](http://gulpjs.com/) to help manage those technologies. Gulp is also used to help optimise your resources for the production purpose.
 
 ### Sass
 > Sass is the most mature, stable, and powerful professional grade CSS extension language in the world.
@@ -20,8 +20,8 @@ The color variables are defined in `components/variables.scss` file. We've also 
 
 You can also define your own media query ranges for small, middle and large displays.
 
-### Jade
-This template engine runs on Node.js and allows you to be very flexible with your HTML layouts. The main file is `_base.jade` which is being extended by `index-*.jade` files and the AJAX pages are located in `pages` directory.
+### Pug
+This template engine runs on Node.js and allows you to be very flexible with your HTML layouts. The main file is `_base.pug` which is being extended by `index-*.pug` files and the AJAX pages are located in `pages` directory.
 
 ### Package managers
 
@@ -55,6 +55,6 @@ There's a number of plugins Gulp uses to run the required tasks, you can see tho
 The tasks themselves are pretty self-explanatory, we've also made sure to comment the file properly. There are:
 - `gulp sass` to build `vava.css` from `vava.scss`, as well as compile `linea.css` from `linea.scss`, using source maps
 - `gulp min:css` to create `oona.min.css` and `lines.min.css`, which are optimised with cssnano and css-mqpacker. The file is placed in `assets/build/` directory. **Note**: This command depends on `gulp sass`, run it first
-- `gulp jade` to build the html files. You need to specify which files you want to compile. This task also beautifies the html, making it more readable and easier to modify
-- `gulp watch` that watches for the changes in your scss files, as well as jade files and runs appropriate commands (`sass` and `jade`) accordingly
+- `gulp pug` to build the html files. You need to specify which files you want to compile. This task also beautifies the html, making it more readable and easier to modify
+- `gulp watch` that watches for the changes in your scss files, as well as pug files and runs appropriate commands (`sass` and `pug`) accordingly
 - `gulp imagemin` to optimise the images found in `assets/images/` directory
