@@ -53,6 +53,7 @@ There's a number of plugins Gulp uses to run the required tasks, you can see tho
 
 #### Tasks
 The tasks themselves are pretty self-explanatory, we've also made sure to comment the file properly. There are:
+- `gulp` (default) to run `gulp sass`, `gulp pug` and `gulp watch`
 - `gulp sass` to build `vava.css` from `vava.scss`, as well as compile `linea.css` from `linea.scss`, using source maps
 - `gulp min:css` to create `oona.min.css` and `lines.min.css`, which are optimised with cssnano and css-mqpacker. The file is placed in `assets/build/` directory. **Note**: This command depends on `gulp sass`, run it first
 - `gulp pug` to build the html files. You need to specify which files you want to compile. This task also beautifies the html, making it more readable and easier to modify
