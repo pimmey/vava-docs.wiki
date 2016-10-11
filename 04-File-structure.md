@@ -10,7 +10,7 @@
 ├── mailer/
 ├── pages/
 ├── src/
-│   ├── jade/
+│   ├── pug/
 │   ├── sass/
 ```
 
