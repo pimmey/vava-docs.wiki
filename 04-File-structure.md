@@ -15,7 +15,7 @@
 ```
 
 ### `assets`
-- `css` contains compiled `react.css` and `linea.css`
+- `css` contains compiled `vava.css` and `linea.css`
 - `font` contains the font files
 - `images` contains the page's images, divided by category. Put all of your images in this directory, as that's where they get optimised via [Gulp tasks](#tasks)
 - `js` contains the core JavaScript file as well as a `skins` directory, containing skin specific JavaScript files
@@ -36,8 +36,8 @@ PHP files that are needed to make the contact form function are located here. In
 This is a dedicated directory for all your AJAX pages. It's obligatory to place them here.
 
 ### `src`
-#### `jade`
-- `./` (i.e. the directory itself) is the home directory of all your `.jade` files, particularly `index.jade`
+#### `pug`
+- `./` (i.e. the directory itself) is the home directory of all your `.pug` files
 - `components` contains reusable Jade components
 - `layout` contains header and footer layouts
 - `pages` is a directory for the pages source
