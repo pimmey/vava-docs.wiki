@@ -17,7 +17,7 @@
 ### `assets`
 - `css` contains compiled `vava.css` and `linea.css`
 - `fonts` contains the font files
-- `images` contains the page's images, divided by category. Put all of your images in this directory, as that's where they get optimised via [Gulp tasks](#tasks)
+- `images` contains the page's images, divided by category. Put all of your images in this directory, as that's where they get optimised via [Gulp tasks](https://github.com/pimmey/vava-docs/wiki/11-Developing-with-Sass,-Pug-&-Gulp#gulp)
 - `js` contains the core JavaScript file, config file and various custom scripts
 
 ### `favicons`
