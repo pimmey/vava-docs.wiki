@@ -8,7 +8,7 @@ The theme was programmed using two wonderful technologies - [Sass](http://sass-l
 ### Sass
 > Sass is the most mature, stable, and powerful professional grade CSS extension language in the world.
 
-Writing styles with Sass is a pure pleasure. We've structured Oona's components to make them easily accessible and editable. The main file is `vava.scss`, which contains `@import`s from all of the components, like common styles, buttons, modals, etc.
+Writing styles with Sass is a pure pleasure. We've structured Vava's components to make them easily accessible and editable. The main file is `vava.scss`, which contains `@import`s from all of the components, like common styles, buttons, modals, etc.
 
 #### Bourbon
 > A simple and lightweight mixin library for Sass.
