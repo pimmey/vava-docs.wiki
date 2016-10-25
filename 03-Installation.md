@@ -1,4 +1,4 @@
-Installing our theme is extremely simple — just upload all the files to your server. In fact, you can test your theme locally on some browsers, like Safari, as well, except for the contact form functionality, which requires a server side language.
+Installing our theme is extremely simple — just upload all the files to your server. In fact, you can test your theme locally on some browsers, as well, except for the contact form functionality, which requires a server side language.
 
 ## Installing http server
 Chrome and Firefox might give you some trouble because of AJAX calls, but you can always install a simple [http server](https://www.npmjs.com/package/http-server) to avoid that. You're gonna need to install [Node.js](https://nodejs.org/en/download/) — simply download and install it. You're also gonna to use [npm](https://www.npmjs.com) as a package manager (it comes bundled with Node.js).
